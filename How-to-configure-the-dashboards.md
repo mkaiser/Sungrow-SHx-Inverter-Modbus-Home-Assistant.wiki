@@ -5,10 +5,10 @@ Navigate to folder [dashboards/_DefaultDashboard_mkaiser](../tree/main/dashboard
 Browse the "dashboards" folder for other contributed dashboards. :)
 
 ##  Home Assistant energy dashboard
-![image](../blob/main/doc/images/HA_Energy_Dashboard.png)
+![image](https://raw.githubusercontent.com/mkaiser/Sungrow-SHx-Inverter-Modbus-Home-Assistant/main/doc/images/HA_Energy_Dashboard.png)
 
 Open the Energy settings ("Configuration" --> "Energy") and adapt the highlighted values as shown in the screenshot: 
 
-![image](../blob/main/images/HA_Energy_Dashboard_config.png)
+![image](https://raw.githubusercontent.com/mkaiser/Sungrow-SHx-Inverter-Modbus-Home-Assistant/main/doc/images/HA_Energy_Dashboard_config.png)
 
 Note, that only the energy in kWh is shown in this dashboard and not the current power (in W).
