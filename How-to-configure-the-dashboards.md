@@ -1,3 +1,5 @@
+# NOTE 2025-12-30. This will be moved to github markdown pages. It will be out-of-date, soon!
+
 #  Configure dashboards (see screenshots below)
 ## PV dashboard
 Navigate to folder [dashboards/_DefaultDashboard_mkaiser](../tree/main/dashboards/_DefaultDashboard_mkaiser) and follow the instructions in [README.md](../blob/main/dashboards/_DefaultDashboard_mkaiser/README.md).
