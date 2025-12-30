@@ -1,3 +1,5 @@
+# NOTE 2025-12-30. This will be moved to github markdown pages. It will be out-of-date, soon!
+
 ## Controlling the EMS (Energy Management System)
 You can set EMS parameters in the third (from left) tab of the pre-configured dashboard. 
 
