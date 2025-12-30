@@ -1,3 +1,7 @@
+# NOTE 2025-12-30. This will be moved to github markdown pages. It will be out-of-date, soon!
+
+
+
 Error: The Modbus connection cuts out after some time and doesn‘t reconnect for some time.
 Solution: Try installing a Modbus proxy on HomeAssistant.
 1. Stop the Modbus connection in HomeAssistant.
