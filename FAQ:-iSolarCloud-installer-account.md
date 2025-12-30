@@ -1,3 +1,6 @@
+NOTE 2025-12-30. This will be moved to github markdown pages. It will be out-of-date, soon!
+
+
 # How to create an iSolarCloud account with installer privileges
 
 ## **⚠️ WARNING ⚠️**
